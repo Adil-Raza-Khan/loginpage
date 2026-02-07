@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auth Page</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<div>
+
+    <nav class="navbar">
+           <div class="logo">MyApp</div>
+           <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#" onclick="showLogin()">Logon</a></li>
+                <li><a href="#" onclick="showRegister()">Register</a></li>
+
+            </ul>
+
+
+            </nav>
+
+            <div class="auth-container">
+                <div class ="tabs">
+                    <button id="loginTab" class="active" onclick="showLogin()">Login</button>
+                    <button id="registerTab" class="tab" onclick="showRegister()">Register</button>
+               </div>
+
+
+
+   <!-- log -->
+
+            <form id="loginForm" class="auth-form">
+                <h2>Login</h2>
+                <input type="text" placeholder="Username" required />
+                <input type="password" placeholder="Password" required />
+                <button type="submit" onclick="showLogin()">Login</button>
+            </form>
+            </div>
+
+        </div>
+
+            <!-- //reg -->
+
+
+
+                <p>
+                    Don't have an account? <a href="#" onclick="showRegister()">Register here</a>
+                </p>
+
+
+
+                <form id="registerForm" class="auth-form hidden">
+                    <h2>Register</h2>
+                    <input type="text" placeholder="Username" required />
+                    <input type="email" placeholder="Email" required />
+                    <input type="password" placeholder="Password" required />
+                    <button type="submit" onclick="showRegister()">Register</button>
+
+                    <!-- <p>
+                        Already have an account? <a href="#" onclick="showLogin()">Login here</a>
+                    </p> -->
+                    </form>
+
+
+
+
+
+
+            </div>
+
+            <script src="js/script.js"></script>
+
+    
+</body>
+</html>
